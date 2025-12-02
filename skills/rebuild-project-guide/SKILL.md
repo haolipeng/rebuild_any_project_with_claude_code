@@ -141,6 +141,11 @@ rebuild generate <template> <project-name>
 
 参考 [对话模板](templates/conversation-templates.md) 获取标准回复格式。
 
+## Go 语言指南
+
+对于 Go 初学者，请参考以下文档：
+- [Go 编码规范](references/go-conventions.md) - 命名、格式、错误处理等规范
+
 ## 故障排除
 
 参考 [常见问题](references/troubleshooting.md) 解决常见问题。
