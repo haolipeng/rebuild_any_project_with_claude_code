@@ -16,13 +16,13 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourname/rebuild-any-project.git
+git clone https://github.com/haolipeng/rebuild_any_project_with_claude_code.git
 
 # 复制 skill 到 Claude Code skills 目录
-cp -r rebuild-any-project/skills/rebuild-project-guide ~/.claude/skills/
+cp -r rebuild_any_project_with_claude_code/skills/rebuild-project-guide ~/.claude/skills/
 
 # 或者项目级使用
-cp -r rebuild-any-project/skills/rebuild-project-guide .claude/skills/
+cp -r rebuild_any_project_with_claude_code/skills/rebuild-project-guide .claude/skills/
 ```
 
 ### 作为独立 CLI 工具
